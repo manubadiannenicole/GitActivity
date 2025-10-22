@@ -1,4 +1,2 @@
-Dianne Nicole K. Manuba
-BSIT 4E
-ITEC 111
-First Git File
+Dianne Nicole K. Manuba BSIT 4E
+ITEC 111 - First Git File
